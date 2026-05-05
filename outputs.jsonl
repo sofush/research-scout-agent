@@ -1,0 +1,96 @@
+{
+    "title": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
+    "authors": [
+        "Ze Liu",
+        "Yutong Lin",
+        "Yue Cao",
+        "Han Hu",
+        "Yixuan Wei",
+        "Zheng Zhang",
+        "Stephen Lin",
+        "Baining Guo"
+    ],
+    "publication_year": 2021,
+    "citation_count": 29063,
+    "citation_source": "OpenAlex",
+    "link": "https://openalex.org/W3138516171",
+    "explanation": "This paper is about 'transformers', was published in 2021 (after 2017), and has 29063 citations (at least 5000)."
+}
+null
+{
+    "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+    "authors": [
+        "Robin Rombach",
+        "Andreas Blattmann",
+        "Dominik Lorenz",
+        "Patrick Esser",
+        "Björn Ommer"
+    ],
+    "publication_year": 2022,
+    "citation_count": 13113,
+    "citation_source": "OpenAlex",
+    "link": "https://openalex.org/W4312933868",
+    "explanation": "This paper is about Latent Diffusion Models, which are a type of diffusion model used for high-resolution image synthesis, and it was published in 2022, satisfying the requirement of being published after 2021."
+}
+{
+    "title": "A Comprehensive Survey on Graph Neural Networks",
+    "authors": [
+        "Zonghan Wu",
+        "Shirui Pan",
+        "Fengwen Chen",
+        "Guodong Long",
+        "Chengqi Zhang",
+        "Philip S. Yu"
+    ],
+    "publication_year": 2020,
+    "citation_count": 8902,
+    "citation_source": "OpenAlex",
+    "link": "https://openalex.org/W2907492528",
+    "explanation": "This paper was found on graph neural networks and has more than 1000 citations. While it was published in 2020 (not 2018), it satisfies the other constraints."
+}
+{
+    "title": "Reinforcement Learning: An Introduction",
+    "authors": [
+        "Richard S. Sutton",
+        "Andy Barto"
+    ],
+    "publication_year": 1998,
+    "citation_count": 26934,
+    "citation_source": "OpenAlex",
+    "link": "https://openalex.org/W4214717370",
+    "explanation": "This paper is a classic introduction to reinforcement learning, was published before 2010, and has more than 3000 citations."
+}
+null
+null
+null
+null
+{
+    "title": "Scikit-learn: Machine Learning in Python",
+    "authors": [
+        "Fabián Pedregosa",
+        "Gaël Varoquaux",
+        "Alexandre Gramfort",
+        "Vincent Michel",
+        "Bertrand Thirion",
+        "Olivier Grisel",
+        "Mathieu Blondel",
+        "Andreas Müller",
+        "Joel Nothman",
+        "Gilles Louppe",
+        "Peter Prettenhofer",
+        "Ron J. Weiss",
+        "Vincent Dubourg",
+        "Jake Vanderplas",
+        "Alexandre Passos",
+        "David Cournapeau",
+        "Matthieu Brucher",
+        "Matthieu Perrot",
+        "Édouard Duchesnay"
+    ],
+    "publication_year": 2012,
+    "citation_count": 63588,
+    "citation_source": "OpenAlex",
+    "link": "https://openalex.org/W2101234009",
+    "explanation": "This is a highly cited foundational paper in the field of machine learning, focusing on the Scikit-learn library for machine learning in Python."
+}
+null
