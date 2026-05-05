@@ -1,5 +1,23 @@
 # Research Scout Agent
 
+Input (prompts) kan findes i filen 'prompts.jsonl'.
+Output kan findes i 'outputs.jsonl'.
+
+## Instruktioner til kørsel
+
+Start ollama og kør herefter `main.py` filen:
+
+```sh
+$ python3 main.py
+```
+
+Programmet har følgende afhængigheder:
+- Python
+- autogen
+- ollama (køres på `localhost:11434`)
+
+API nøgler er ikke nødvendige.
+
 ## Kort reflection
 
 ### What worked well?
